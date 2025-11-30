@@ -1,0 +1,16 @@
+package com.trading_pnl_backend.trading_pnl_backend.payload;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class TransactionSummaryDTO {
+    private String instrument;
+    private int totalBuyQuantity;
+    private int totalSellQuantity;
+    private double totalBuyValue;
+    private double totalSellValue;
+}
